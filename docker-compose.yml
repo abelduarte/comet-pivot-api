@@ -1,5 +1,8 @@
 services:
   comet-pivot-api:
+    user: "21009:21009"
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
     build: .
     restart: unless-stopped
     environment:
